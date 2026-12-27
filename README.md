@@ -74,6 +74,6 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wolf-dark.svg" />
-    <img src="assets/wolf-light.svg" width="800" alt="A wolf walks by, stops to look at you, and walks on." />
+    <img src="assets/wolf-light.svg" width="640" alt="A wolf walks by, stops to look at you, and walks on." />
   </picture>
 </div>
