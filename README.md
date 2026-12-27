@@ -9,7 +9,6 @@
 - Data Scientist &amp; AI/ML Engineer
 - MSc Data Science @ TU Wien
 - BEng Computer Engineering @ Erciyes University
-
 </pre>
 
 <p align="center">
