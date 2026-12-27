@@ -72,3 +72,10 @@
   <img src="assets/badges/esp32.svg" alt="ESP32" />
   <img src="assets/badges/mqtt.svg" alt="MQTT" />
 </p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wolf-dark.svg" />
+    <img src="assets/wolf-light.svg" width="800" alt="A wolf walks by, stops to look at you, and walks on." />
+  </picture>
+</div>
