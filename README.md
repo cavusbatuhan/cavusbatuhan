@@ -6,11 +6,10 @@
 </div>
 
 <pre>
-- Aspiring Data Scientist &amp; AI/ML Engineer
+- Data Scientist &amp; AI/ML Engineer
 - MSc Data Science @ TU Wien
 - BEng Computer Engineering @ Erciyes University
-- Turkish, English, German (beginner)
-- Vienna, Austria
+
 </pre>
 
 <p align="center">
