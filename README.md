@@ -38,37 +38,37 @@
 <p><samp><b>› AI, ML &amp; DATA</b></samp></p>
 
 <p>
-  <img src="https://img.shields.io/badge/scikit--learn-B8560B?style=for-the-badge" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-2F6690?style=for-the-badge" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-C2570C?style=for-the-badge" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/faster--whisper-0F766E?style=for-the-badge" alt="faster-whisper" />
-  <img src="https://img.shields.io/badge/Vosk-00796B?style=for-the-badge" alt="Vosk" />
+  <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" />
+  <img src="assets/badges/pandas.svg" alt="pandas" />
+  <img src="assets/badges/numpy.svg" alt="NumPy" />
+  <img src="assets/badges/jupyter.svg" alt="Jupyter" />
+  <img src="assets/badges/faster-whisper.svg" alt="faster-whisper" />
+  <img src="assets/badges/vosk.svg" alt="Vosk" />
 </p>
 
 <p><samp><b>› LLM</b></samp></p>
 
 <p>
-  <img src="https://img.shields.io/badge/LLM%20Evaluation-6E40C9?style=for-the-badge" alt="LLM Evaluation" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/Claude%20API-B4532F?style=for-the-badge" alt="Claude API" />
+  <img src="assets/badges/llm-evaluation.svg" alt="LLM Evaluation" />
+  <img src="assets/badges/prompt-engineering.svg" alt="Prompt Engineering" />
+  <img src="assets/badges/claude-api.svg" alt="Claude API" />
 </p>
 
 <p><samp><b>› LANGUAGES</b></samp></p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-2D5F8A?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge" alt="R" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge" alt="C" />
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/sql.svg" alt="SQL" />
+  <img src="assets/badges/r.svg" alt="R" />
+  <img src="assets/badges/c.svg" alt="C" />
 </p>
 
 <p><samp><b>› TOOLS &amp; HARDWARE</b></samp></p>
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-3E6E93?style=for-the-badge" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-C9371D?style=for-the-badge" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-1F6FEB?style=for-the-badge" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/ESP32-A61C1C?style=for-the-badge" alt="ESP32" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge" alt="MQTT" />
+  <img src="assets/badges/mysql.svg" alt="MySQL" />
+  <img src="assets/badges/git.svg" alt="Git" />
+  <img src="assets/badges/github-actions.svg" alt="GitHub Actions" />
+  <img src="assets/badges/esp32.svg" alt="ESP32" />
+  <img src="assets/badges/mqtt.svg" alt="MQTT" />
 </p>
