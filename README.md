@@ -73,7 +73,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wolf-dark.svg" />
-    <img src="assets/wolf-light.svg" width="640" alt="A wolf walks by, stops to look at you, and walks on." />
+    <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/wolf-dark.svg" />
+    <source media="(max-width: 1100px)" srcset="assets/wolf-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wolf-wide-dark.svg" />
+    <img src="assets/wolf-wide-light.svg" width="100%" alt="A wolf walks by, stops to look at you, and walks on." />
   </picture>
 </div>
